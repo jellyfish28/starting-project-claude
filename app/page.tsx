@@ -38,6 +38,7 @@ export default function Home() {
     <CardListPage
       heading="Main advantages of Claude"
       textColorClassName="text-purple-700 dark:text-purple-400"
+      h1ColorClassName="text-green-700 dark:text-green-400"
       items={advantages.map((advantage) => ({
         id: advantage.title,
         ...advantage,
