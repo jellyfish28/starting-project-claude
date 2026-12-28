@@ -11,6 +11,8 @@ type CardListPageProps = {
   titleClassName?: string;
   /** Text color classes for all text, replacing the default colors. */
   textColorClassName?: string;
+  /** Text color classes for the h1 only, taking precedence over textColorClassName. */
+  h1ColorClassName?: string;
 };
 
 export default function CardListPage({
@@ -19,6 +21,7 @@ export default function CardListPage({
   emptyMessage,
   titleClassName = "",
   textColorClassName,
+  h1ColorClassName,
 }: CardListPageProps) {
   const headingColor = textColorClassName ?? "text-black dark:text-zinc-50";
   const bodyColor = textColorClassName ?? "text-zinc-600 dark:text-zinc-400";
@@ -27,7 +30,7 @@ export default function CardListPage({
     <main className="flex min-h-screen items-center justify-center bg-white px-6 py-16 font-sans dark:bg-black">
       <div className="w-full max-w-4xl">
         <h1
-          className={`text-3xl font-semibold tracking-tight ${headingColor}`}
+          className={`text-3xl font-semibold tracking-tight ${h1ColorClassName ?? headingColor}`}
         >
           {heading}
         </h1>
