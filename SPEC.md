@@ -56,7 +56,7 @@ Cards are shown in one column on narrow screens and in two columns from 640px wi
 
 ### Light and dark themes
 
-The colors follow the operating system or browser color scheme setting. There is no manual theme switch.
+The colors follow the operating system or browser color scheme setting. There is no manual theme switch. All text on the home page is purple, in a darker shade on the light theme and a lighter shade on the dark theme.
 
 ### Semantic markup
 
